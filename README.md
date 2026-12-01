@@ -1,4 +1,4 @@
 # Prueba-homo-2
 
 
-[Enlace](index.html)
+[Enlace](https://josemamr.github.io/Prueba-homo-2/)
